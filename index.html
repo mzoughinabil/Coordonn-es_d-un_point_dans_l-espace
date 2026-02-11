@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Géométrie 3D Interactive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.geogebra.org/apps/deployggb.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Activité de Géométrie 3D - Par Mzoughi Nabil</h1>
+        <div class="theme-switch-wrapper">
+            <span>Jour</span>
+            <label class="theme-switch" for="checkbox">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round"></div>
+            </label>
+            <span>Nuit</span>
+        </div>
+    </header>
+    <main class="main-container">
+        <div id="activity-panel">
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+            <h2>Placer le sommet <span id="point-name">C</span></h2>
+            <p>Entrez les coordonnées du sommet demandé.</p>
+            <div class="coord-inputs">
+                <div class="coord-input"><label for="x-coord">x:</label><input type="number" id="x-coord" name="x" step="0.5"></div>
+                <div class="coord-input"><label for="y-coord">y:</label><input type="number" id="y-coord" name="y" step="0.5"></div>
+                <div class="coord-input"><label for="z-coord">z:</label><input type="number" id="z-coord" name="z" step="0.5"></div>
+            </div>
+            <button id="verify-btn">Vérifier</button>
+            <p id="feedback-message" aria-live="polite" aria-atomic="true"></p>
+            <div class="actions-container">
+                <button id="help-btn" class="btn-secondary">Aide (<span id="help-count">2</span>)</button>
+                <button id="skip-btn" class="btn-secondary">Passer</button>
+            </div>
+        </div>
+        <div id="geogebra-container"></div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
